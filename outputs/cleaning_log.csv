@@ -1,0 +1,10 @@
+step,action,rows_before,rows_after,rows_removed,note
+1,Load original CSV,4966,4966,0,"20 columns, all stored as text"
+2,Placeholders -> NaN; drop empty-shell rows (no price/area/location),4966,4938,28,19 'Not Available' rows + 9 'Error' rows
+3a,Drop duplicated ad_id,4938,4938,0,real listings had unique ad_id
+3b,Drop re-posted ads (same seller + identical attributes),4938,4838,100,keep the first copy; identical ads from different sellers are kept
+4,"Convert price, down_payment, area, bedrooms, bathrooms, level to numbers; furnished -> 0/1/NaN",4838,4838,0,"'10+' -> 10, 'Ground' -> 0, '0% Down Payment' -> 0, 'Highest' -> NaN"
+5,Split location into compound_or_district + area_name; unify 'Giza District' -> 'Giza',4838,4838,0,names were otherwise consistent (no case/space variants)
+6,Parse amenities into 14 binary columns + amenity_count (unknown stays NaN),4838,4838,0,1027 listings have no amenities information
+8,Remove extreme AND inconsistent rows (3xIQR on log scale + price per m² below lower mild fence),4838,4827,11,luxury / high-end outliers kept
+10,"Save clean table (seller-identifying columns, link, title and creation_date are NOT saved)",4827,4827,0,31 columns

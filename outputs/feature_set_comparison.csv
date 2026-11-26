@@ -1,0 +1,7 @@
+set,content,columns after encoding,covers,silhouette (K=6),Davies-Bouldin (K=6),Calinski-Harabasz (K=6),smallest / largest cluster %,stability ARI (K=6)
+A,price + area,2,"price, area",0.3441267551118808,0.8455240830703014,2983.0953575408375,4.7 / 32.5,0.6466500357022956
+B,A + bedrooms + bathrooms,4,"price, area, rooms",0.3029538962390326,1.1271327371031907,2171.2784890569064,7.9 / 29.7,0.9602947075386993
+C,B + property type + location,22,"price, area, rooms, type, location",0.17976463078345808,1.592396018891744,1212.2637913805124,7.7 / 29.4,0.9710484439353871
+D,C + amenity_count + furnished (FINAL),24,all five concepts,0.1552221981597051,1.6861212100363163,940.5898537210483,9.2 / 26.8,0.9586569614870658
+E,C + 14 amenity flags + furnished,37,all five concepts (multi-hot amenities),0.09178460739205627,2.3267575752715075,620.4007102499505,9.1 / 24.1,0.9141074287778475
+F,D with price per m² instead of price,24,all five concepts,0.15461082575848842,1.658840062261995,894.1880034348777,8.8 / 25.3,0.969682074366806
