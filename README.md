@@ -12,7 +12,8 @@ build a Streamlit app that places any new property into a segment.
 | *(write your name)* | | | |
 | *(write your name)* | | | |
 | *(write your name)* | | | |
-
+| *(write your name)* | | | |
+| *(write your name)* | | | |
 ---
 
 ## 1 · Results at a glance
