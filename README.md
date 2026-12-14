@@ -9,11 +9,12 @@ build a Streamlit app that places any new property into a segment.
 
 | Team member | ID | Major | Main responsibility |
 |---|---|---|---|
-| *Ammar Mahmoud Ali* |931260124 |Data Science | |
-| *Arwa Yasser Ahmed * |931260160 |Data Science | |
-| *shahd eltaib Omar * |931240174 |Data Science | |
-| *Sara adel abd El Aziz* |931260161 |Data Science | |
-| *Omar Mohamed Omar * |9124029 |Data Science | |
+| *Ammar Mahmoud Ali* |931260124 |Data Science |data understanding 
+data dictionary&&Streamlit app, Readme, report, slides|
+| *Arwa Yasser Ahmed* |931260160 |Data Science |Cleaning + EDA|
+| *shahd eltaib Omar* |931240174 |Data Science |Feature engineering + pipeline|
+| *Sara adel abd El Aziz* |931260161 |Data Science |Clustering models + tuning|
+| *Omar Mohamed Omar* |931240239 |Data Science |Evaluation + interpretation |
 ---
 
 ## 1 · Results at a glance
