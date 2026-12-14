@@ -9,11 +9,11 @@ build a Streamlit app that places any new property into a segment.
 
 | Team member | ID | Major | Main responsibility |
 |---|---|---|---|
-| *(write your name)* | | | |
-| *(write your name)* | | | |
-| *(write your name)* | | | |
-| *(write your name)* | | | |
-| *(write your name)* | | | |
+| *Ammar Mahmoud Ali* |931260124 |Data Science | |
+| *Arwa Yasser Ahmed * |931260160 |Data Science | |
+| *shahd eltaib Omar * |931240174 |Data Science | |
+| *Sara adel abd El Aziz* |931260161 |Data Science | |
+| *Omar Mohamed Omar * |9124029 |Data Science | |
 ---
 
 ## 1 · Results at a glance
